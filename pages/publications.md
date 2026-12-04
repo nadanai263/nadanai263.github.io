@@ -30,7 +30,7 @@ description: ---
 <div class="row">
 	<div class="col-sm-8 order-1">
 	<ul>
-	<li>>Stam MJ, Oyarzún DA, Laohakunakorn N & Wood CW (2026) Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures. <i>PLOS Computational Biology</i> <b>22</b> <a href="https://doi.org/10.1371/journal.pcbi.1014929">https://doi.org/10.1371/journal.pcbi.1014929</a></li>
+	<li>Stam MJ, Oyarzún DA, Laohakunakorn N & Wood CW (2026) Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures. <i>PLOS Computational Biology</i> <b>22</b> <a href="https://doi.org/10.1371/journal.pcbi.1014929">https://doi.org/10.1371/journal.pcbi.1014929</a></li>
 	</ul>
 	</div>
 	<div class="col-sm order-2">
