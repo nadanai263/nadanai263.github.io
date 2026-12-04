@@ -7,6 +7,11 @@ description: ---
 <div class="container-fluid">
 
 <ul>
+
+<p><li>26 November 2026 &#187; The first preprint from Christoph's PhD is out now on bioRxiv: <a href="https://www.biorxiv.org/content/10.64898/2026.11.24.768839.abstract">Uncovering mechanisms of cell-free protein synthesis using tailored coarse-grained models</a>.</li></p>
+
+<p><li>23 November 2026 &#187; Michael's paper <a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014929">Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures</a> is finally published in PLOS Computational Biology.</li></p>
+
 <p><li>28 October 2026 &#187; Huge congratulations to Dr Christoph Wagner who successfully defended his thesis today. Thank you to his fantastic co-supervisor Andrea Weiße, and examiners Heinz Koeppl and Peter Swain. Christoph's work on cell-free ribosomal regeneration was hugely ambitious and I think we made big inroads towards tackling this longstanding problem. Stay tuned for future publications on this topic... meanwhile we wish him all the best as he takes up a new postdoctoral position with the Adamala group.</li></p>
 <div class="container-fluid">
 <div class="row">

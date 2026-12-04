@@ -14,7 +14,7 @@ description: ---
 <div class="row">
 	<div class="col-sm-8 order-1">
 	<ul>
-	<li>Stam MJ, Oyarzún DA, Laohakunakorn N & Wood CW (2024) Large scale analysis of predicted protein structures links model features to <i>in vivo</i> behaviour. <i>bioRxiv</i> <a href="https://doi.org/10.1101/2024.04.10.588835">https://doi.org/10.1101/2024.04.10.588835</a></li>
+	<li>Wagner, CS, Laohakunakorn N & Weisse AY (2026) Uncovering mechanisms of cell-free protein synthesis using tailored coarse-grained models. <i>bioRxiv</i> <a href="https://doi.org/10.64898/2026.11.24.768839">https://doi.org/10.64898/2026.11.24.768839</a></li>
 	</ul>
 	</div>
 	<div class="col-sm order-2">
@@ -25,6 +25,19 @@ description: ---
 ---
 <div class="container-fluid">
 <h4>Peer-reviewed</h4>
+</div>
+
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>>Stam MJ, Oyarzún DA, Laohakunakorn N & Wood CW (2026) Large-scale analysis of AlphaFold structures reveals organism-specific physicochemical signatures. <i>PLOS Computational Biology</i> <b>22</b> <a href="https://doi.org/10.1371/journal.pcbi.1014929">https://doi.org/10.1371/journal.pcbi.1014929</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	<figure>
+	<img src="/assets/images/logo_PLOS.jpg" width="100%" alt="plos" class="float-left">
+	</figure>
+	</div>
 </div>
 
 <div class="row">
