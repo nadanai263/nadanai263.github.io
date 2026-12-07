@@ -5,6 +5,19 @@ tagline:
 description: ---
 ---
 
+<p><li>4 December 2026 &#187; A big celebration for Dr Aarushi Ruhela who passed her viva today. Many thanks to examiners Karen Polizzi and Alistair Elfick, and in particular her co-supervisor Jamie Marland who was a fantastic collaborator. We wish Aarushi every success as she takes up a new post in Aurore Dupin's lab in Bordeaux.</li></p>
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm">
+  <figure>
+   <img src="/assets/images/ARviva2.jpeg" width="40%" alt="ARviva">
+   <img src="/assets/images/ARviva1.jpeg" width="40%" alt="ARviva">
+  </figure>
+  </div>
+</div>
+</div>
+
+
 <div class="container-fluid">
 	<div class="row">
 		<div class="col-sm order-2">
