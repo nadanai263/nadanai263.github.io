@@ -90,7 +90,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/SPa.png" width="100%" alt="SY" class="float-left">
+			<img src="/assets/images/SPa.jpg" width="100%" alt="SP" class="float-left">
 				</figure>
 			</div>
 	</div>
@@ -183,7 +183,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/AP.jpg" width="100%" alt="NL" class="float-left" />
+			<img src="/assets/images/AP.png" width="100%" alt="AP" class="float-left" />
 				</figure>
 			</div>
 	</div>
@@ -199,7 +199,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/SL.png" width="100%" alt="SL" class="float-left">
+			<img src="/assets/images/SL.jpg" width="100%" alt="SL" class="float-left">
 				</figure>
 			</div>
 	</div>
