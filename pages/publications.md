@@ -326,5 +326,60 @@ description: ---
 
 
 ---
+<div class="container-fluid">
+<h4>Theses</h4>
+</div>
 
-Laohakunakorn N (2015) Electrokinetic phenomena in nanopore transport. [https://doi.org/10.17863/CAM.16629](https://doi.org/10.17863/CAM.16629)
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>Paterson SM (2025) Cell free protein engineering using high throughput microfluidics. <a href="https://dx.doi.org/10.7488/era/6659">https://dx.doi.org/10.7488/era/6659</a> <a href="/assets/pdfs/PatersonSM_2025.pdf">PDF</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	</div>	
+</div>
+
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>Yadav S (2025) Engineering synthetic metabolism for enhanced cell-free protein synthesis in the PURE system. <a href="https://dx.doi.org/10.7488/era/6426">https://dx.doi.org/10.7488/era/6426</a> <a href="/assets/pdfs/YadavS_2025.pdf">PDF</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	</div>	
+</div>
+
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>Perkins A (2025) Towards open-source optimisation for bespoke cell-free protein synthesis systems. <a href="https://dx.doi.org/10.7488/era/6280">https://dx.doi.org/10.7488/era/6280</a> <a href="/assets/pdfs/PerkinsA_2025.pdf">PDF</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	</div>	
+</div>
+
+
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>Stam M (2024) Data-driven evaluation of designed proteins using structural features, machine learning and cell-free expression systems. <a href="https://dx.doi.org/10.7488/era/4991">https://dx.doi.org/10.7488/era/4991</a> <a href="/assets/pdfs/Stam2024.pdf">PDF</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	</div>	
+</div>
+
+
+<div class="row">
+	<div class="col-sm-8 order-1">
+	<ul>
+	<li>Laohakunakorn N (2015)  Electrokinetic phenomena in nanopore transport. <a href="https://doi.org/10.17863/CAM.16629">https://doi.org/10.17863/CAM.16629</a> <a href="/assets/pdfs/NLthesis.pdf">PDF</a></li>
+	</ul>
+	</div>
+	<div class="col-sm order-2">
+	</div>	
+</div>
+
+
