@@ -105,7 +105,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/NZL.jpg" width="100%" alt="NZL" class="float-left">
+			<img src="/assets/images/NZL.jpeg" width="100%" alt="NZL" class="float-left">
 				</figure>
 			</div>
 	</div>
@@ -275,7 +275,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/RL.jpg" width="100%" alt="RL" class="float-left">
+			<img src="/assets/images/RL.jpeg" width="100%" alt="RL" class="float-left">
 				</figure>
 			</div>
 	</div>
@@ -387,7 +387,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/DK.jpg" width="100%" alt="DK" class="float-left">
+			<img src="/assets/images/DK.jpeg" width="100%" alt="DK" class="float-left">
 				</figure>
 			</div>
 	</div>
@@ -432,7 +432,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/BM.jpg" width="100%" alt="NL" class="float-left" />
+			<img src="/assets/images/BM.jpeg" width="100%" alt="BM" class="float-left" />
 				</figure>
 			</div>
 	</div>
@@ -448,7 +448,7 @@ description: ---
 			</div>
 			<div class="col-sm order-2">
 			<figure>
-			<img src="/assets/images/SP.jpg" width="100%" alt="NL" class="float-left" />
+			<img src="/assets/images/SP.jpeg" width="100%" alt="SP" class="float-left" />
 				</figure>
 			</div>
 	</div>
