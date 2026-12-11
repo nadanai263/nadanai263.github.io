@@ -8,9 +8,8 @@ description: ---
 <div class="container-fluid">
 	<div class="row">
 		<div class="col-sm order-2">
-			<p>Welcome! We are a research group at <a href="https://www.ed.ac.uk/">The University of Edinburgh</a>. Led by Dr Nadanai Laohakunakorn, our vision is to master the use of <b>cell-free synthetic biology</b> to enable a wide variety of applications in biomanufacturing, biosensing, and healthcare. </p>
-			<p>Harnessing these simplified mimics of living cells gives us a unique approach to understanding life, by building it up from its most basic components. </p>
-			<p>Between 2019 and 2026, we ran a number of projects involving cell-free systems, which you can read about on our <a href="{{ BASE_PATH }}/pages/research.html">Research</a> and <a href="{{ BASE_PATH }}/pages/publications.html">Publications</a> pages.</p>
+			<p>Welcome! We are a research group at <a href="https://www.ed.ac.uk/">The University of Edinburgh</a>. Led by Dr Nadanai Laohakunakorn, our vision is to master the use of <b>cell-free synthetic biology</b>. Harnessing these simplified mimics of living cells gives us a unique approach to understanding life, by building it up from its most basic components.</p>
+			<p>Between 2019 and 2026, we ran a number of projects which you can read about on our <a href="{{ BASE_PATH }}/pages/research.html">Research</a> and <a href="{{ BASE_PATH }}/pages/publications.html">Publications</a> pages.</p>
 			<p>Although we currently do not have any active projects, Nadanai continues to advise, consult, and lecture on topics related to cell-free and engineering biology, both at the university and beyond. </p>
 			<p>Please contact us if you would like more information!</p>
 		</div>
