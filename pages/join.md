@@ -19,10 +19,6 @@ description: ---
 
 We do not currently have any vacancies.
 
-Numerous funding opportunities for **PhD students** are listed on the University [website](https://www.ed.ac.uk/student-funding/postgraduate). These include the [Darwin Trust](https://darwintrust.bio.ed.ac.uk/), [Commonwealth](https://www.ed.ac.uk/student-funding/postgraduate/international/other-funding/commonwealth), and [Carnegie](https://www.carnegie-trust.org/award-schemes/carnegie-phd-scholarships/) scholarships as well as national scholarships. General information about the PhD programme can be found [here](https://www.ed.ac.uk/studying/postgraduate/degrees/index.php?r=site/view&id=12).
-
-**Postdoctoral** funding linked to specific projects will be advertised as they become available. Additionally, we would be able to support excellent candidates for external fellowships (e.g. [EPSRC](https://epsrc.ukri.org/skills/fellows/), [Marie Curie](https://ec.europa.eu/research/mariecurieactions/), [HFSP](https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships), [Newton](https://royalsociety.org/grants-schemes-awards/grants/newton-international/), [1851](https://www.royalcommission1851.org/awards/)); please get in touch to discuss prospective applications.
-
 ---
 
 **Contact Information**
