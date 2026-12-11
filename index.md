@@ -16,7 +16,9 @@ description: ---
 		<div class="col-sm order-1">
 		<figure>
 			<img src="/assets/images/emboss_v2.jpg" width="100%" alt="CF">
-			<figcaption><i>Photo: Z. Swank</i></figcaption>
+			</figure>
+			<figure>
+			<img src="/assets/images/hike_crop.jpg" width="100%" alt="CF">
 			</figure>
 		</div>
 
